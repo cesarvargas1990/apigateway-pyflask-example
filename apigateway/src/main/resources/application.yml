@@ -11,7 +11,7 @@ AES256_SECRET_KEY: 034fa9badce4ed139b7f12d932044c82faef96f467e8f2d5d5fcd509aaf13
 AES256_SALT_BODY: rVIu/2Uks6i4S4c7fBrRNcaK2tLl92DYKV1ZxgBLYrE=
 AES256_SECRET_KEY_BODY: acb39d81a90ad5cae907af65b37fab25e8b00d62a396985b28805d6572d1f575
 
-url: http://keycloak:9090/realms/mycompany-microservices-realm/protocol/openid-connect/token
+url: http://localhost:9090/realms/mycompany-microservices-realm/protocol/openid-connect/token
 clientId: spring-cloud-gateway-client
 grantType: password
 clientSecret: 0859426e-bb03-451d-be15-5e41c4240e1c

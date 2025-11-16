@@ -34,7 +34,7 @@ public class ProductoController {
         this.webClientBuilder = webClientBuilder;
     }
 
-    private static final String PRODUCT_SERVICE_URL = "http://flask-app:5000/productos";
+    private static final String PRODUCT_SERVICE_URL = "http://localhost:5000/productos";
 
     @ResponseBody
     @PostMapping(value = "/crearProducto", consumes = MediaType.APPLICATION_JSON_VALUE)
